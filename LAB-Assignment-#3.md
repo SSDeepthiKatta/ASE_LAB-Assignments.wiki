@@ -68,5 +68,5 @@ Fig 16. Code Quality results for Barcode Scanner Page using JSLint.
 [Google Dev Site](https://developers.google.com)   
 [Facebook Dev Site](https://developers.facebook.com/)   
 [Face++](https://www.faceplusplus.com/)   
-[Barcode Scanner](https://www.programmableweb.com/api/barcode-scanner)
- 
+[Barcode Scanner](https://www.programmableweb.com/api/barcode-scanner)   
+[JS Lint ](http://www.jslint.com/)
