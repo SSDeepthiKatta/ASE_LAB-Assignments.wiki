@@ -1,6 +1,6 @@
 
 Welcome to Lab Assignment #3 Wiki Page!
-Submission on 2/8/17* 
+Submission on 2/8/17
 ***
 
 # Abstract:
@@ -67,6 +67,6 @@ Fig 15. Code Quality results for Face Detection Page using JSLint.
 Fig 16. Code Quality results for Barcode Scanner Page using JSLint.
 
 References:
-https://www.faceplusplus.com/
-http://www.programmableweb.com/api/barcode-scanner
+[Face++](https://www.faceplusplus.com/)
+[Barcode Scanner](https://www.programmableweb.com/api/barcode-scanner)
  
