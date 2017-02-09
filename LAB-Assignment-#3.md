@@ -16,42 +16,36 @@ Fig 3. Wireframe for Face Detection Page for the User Interface.
  
 Fig 4. Wireframe for Bar Code Set Up for the UI.
 # TASK 2: Create OAuth Login and Registration
-**Login Page:**
+**Login Page:**   
 OAuth Login are created using the Google Mail and Facebook API’s. The authorization details the account namely username and password to Login into the website. The website displays the Client Mash Up’s.
  
-Fig 4. Login Page showing two OAuth Login and registration.
-
-**Facebook Login:**
+Fig 4. Login Page showing two OAuth Login and registration.  
+**Facebook Login:**   
 To login via Facebook Account, the user credentials are needed and when successfully logged in, the website redirects to the Home Page of the Web Application.
 
-Fig 5. OAuth Login for Facebook.
-
-**Gmail Login:**
+Fig 5. OAuth Login for Facebook.   
+**Gmail Login:**   
 In order to Login into the account using Google Mail, the user credentials namely username and password are entered. 
 
 Fig 6. OAuth Login for Google Mail.
 # TASK 3: Client Side Mash Up
-**Home Page:**
+**Home Page:**   
 By signing into the account, the website redirects to the Home Page where Client Mash Up’s are displayed. The Home Page provides the different functionalities of the Mashup Applications created using Web services. The links are provided below in the Home page along with some description which explains the functionality of the Applications created.
  
-Fig 7. Home Page for the Website displaying Client Mash Up’s.
-
-**Face Detection Page:**
+Fig 7. Home Page for the Website displaying Client Mash Up’s.   
+**Face Detection Page:**   
 Face Detection functionality has been developed by using Face ++ API.
  
-Fig 8. Face Detection Page of the Web Application.
-
+Fig 8. Face Detection Page of the Web Application.   
 This takes the URL of the Image as input and detects the number of persons in the Image using Facial recognition. In addition to the above feature, this functionality also gives the information about all the people whose are present in the image like Gender, Age, Race and their Smiling Value depicted from the Image.
  
 Fig 9. Face Detection results for Image 1.
  
-Fig 10. Face Detection results for Image 2.
-
-**Bar Code Scanner Page:**
+Fig 10. Face Detection results for Image 2.   
+**Bar Code Scanner Page:**   
 Barcode Scanning functionality is developed using Inlite API.
  
-Fig 11. Barcode Scanner Page for Web Application.
-
+Fig 11. Barcode Scanner Page for Web Application.   
 Barcode scanner functionality accepts URL of the barcoded image as input and displays the Image on the side. The data relating to the barcode like Text, Data, Type, Length, Page, Rotation, Left, Top, Right, Bottom and File are displayed as the results.
  
 Fig 12. Barcode results for the image inserted.
@@ -64,9 +58,8 @@ Fig 14. Code Quality results for Gmail Login using JSLint.
  
 Fig 15. Code Quality results for Face Detection Page using JSLint.
  
-Fig 16. Code Quality results for Barcode Scanner Page using JSLint.
-
-References:
-[Face++](https://www.faceplusplus.com/)
+Fig 16. Code Quality results for Barcode Scanner Page using JSLint.   
+**References:**  
+[Face++](https://www.faceplusplus.com/)   
 [Barcode Scanner](https://www.programmableweb.com/api/barcode-scanner)
  
