@@ -1,7 +1,8 @@
 
 Welcome to Lab Assignment #3 Wiki Page!
-
 Submission on 2/8/17
+***
+
 # Abstract:
 A Web Application is designed to provide a User to Login through social media like Gmail, Facebook. It also provides Client Mashup by using different knowledge services and web services. This application contains Web services Face + + for Face Detection and Inlite for Bar Code Scanning.
 # Task 1: Design a UI using a Wireframe Tool
