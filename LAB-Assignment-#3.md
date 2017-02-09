@@ -19,11 +19,13 @@ Fig 4. Wireframe for Bar Code Set Up for the UI.
 **Login Page:**   
 OAuth Login are created using the Google Mail and Facebook API’s. The authorization details the account namely username and password to Login into the website. The website displays the Client Mash Up’s.
  
-Fig 4. Login Page showing two OAuth Login and registration.  
+Fig 4. Login Page showing two OAuth Login and registration.   
+  
 **Facebook Login:**   
 To login via Facebook Account, the user credentials are needed and when successfully logged in, the website redirects to the Home Page of the Web Application.
 
 Fig 5. OAuth Login for Facebook.   
+   
 **Gmail Login:**   
 In order to Login into the account using Google Mail, the user credentials namely username and password are entered. 
 
@@ -33,6 +35,7 @@ Fig 6. OAuth Login for Google Mail.
 By signing into the account, the website redirects to the Home Page where Client Mash Up’s are displayed. The Home Page provides the different functionalities of the Mashup Applications created using Web services. The links are provided below in the Home page along with some description which explains the functionality of the Applications created.
  
 Fig 7. Home Page for the Website displaying Client Mash Up’s.   
+   
 **Face Detection Page:**   
 Face Detection functionality has been developed by using Face ++ API.
  
@@ -42,6 +45,7 @@ This takes the URL of the Image as input and detects the number of persons in th
 Fig 9. Face Detection results for Image 1.
  
 Fig 10. Face Detection results for Image 2.   
+   
 **Bar Code Scanner Page:**   
 Barcode Scanning functionality is developed using Inlite API.
  
@@ -59,6 +63,7 @@ Fig 14. Code Quality results for Gmail Login using JSLint.
 Fig 15. Code Quality results for Face Detection Page using JSLint.
  
 Fig 16. Code Quality results for Barcode Scanner Page using JSLint.   
+   
 **References:**  
 [Face++](https://www.faceplusplus.com/)   
 [Barcode Scanner](https://www.programmableweb.com/api/barcode-scanner)
