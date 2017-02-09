@@ -1,6 +1,6 @@
 
 Welcome to Lab Assignment #3 Wiki Page!
-Submission on 2/8/17
+Submission on 2/8/17* 
 ***
 
 # Abstract:
