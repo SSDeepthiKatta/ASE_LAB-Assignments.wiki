@@ -55,13 +55,13 @@ Barcode scanner functionality accepts URL of the barcoded image as input and dis
 Fig 13. Barcode results for the image inserted.
 # TASK 4: Code Quality Analysis Using JSLint
 The java script is copy pasted into the jslint.com to quality check the code for the Web Application.
-
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%203/Documentation/Images/14.Fb_JS.bmp)
 Fig 14. Code Quality results for Facebook Login Page.
- 
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%203/Documentation/Images/15.Gmail_JS.bmp)
 Fig 15. Code Quality results for Gmail Login using JSLint.
- 
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%203/Documentation/Images/16.FaceD_JS.bmp)
 Fig 16. Code Quality results for Face Detection Page using JSLint.
- 
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%203/Documentation/Images/17.Barcode_JS.bmp) 
 Fig 17. Code Quality results for Barcode Scanner Page using JSLint.   
    
 **References:**  
