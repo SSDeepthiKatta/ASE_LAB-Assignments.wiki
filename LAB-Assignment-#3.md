@@ -49,8 +49,9 @@ Fig 11. Face Detection results for Image 2.
 Barcode Scanning functionality is developed using Inlite API.
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%203/Documentation/Images/8.barCodeScan.bmp)  
 Fig 12. Barcode Scanner Page for Web Application.   
+  
 Barcode scanner functionality accepts URL of the barcoded image as input and displays the Image on the side. The data relating to the barcode like Text, Data, Type, Length, Page, Rotation, Left, Top, Right, Bottom and File are displayed as the results.
-https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%203/Documentation/Images/9.BS1.bmp  
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%203/Documentation/Images/9.BS1.bmp)  
 Fig 13. Barcode results for the image inserted.
 # TASK 4: Code Quality Analysis Using JSLint
 The java script is copy pasted into the jslint.com to quality check the code for the Web Application.
