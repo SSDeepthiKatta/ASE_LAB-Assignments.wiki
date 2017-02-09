@@ -1,5 +1,5 @@
 
-Welcome to Lab Assignment #3 Wiki Page!   
+**Welcome to Lab Assignment #3 Wiki Page!**   
 Submission on 2/8/17
 ***
 
@@ -7,14 +7,14 @@ Submission on 2/8/17
 A Web Application is designed to provide a User to Login through social media like Gmail, Facebook. It also provides Client Mashup by using different knowledge services and web services. This application contains Web services Face + + for Face Detection and Inlite for Bar Code Scanning.
 # Task 1: Design a UI using a Wireframe Tool
 User Interface are displayed in Wireframes. The tool used for creating Wireframes is creately.com. The website consists of Login page where two OAuth are created to Sign In into the account. The user can simply create account and Sign Up. 
-![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%203/Documentation/Images/10.LoginPage.png)
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%203/Documentation/Images/10.LoginPage.png)   
 Fig 1. Wireframe showing the Login Page for the Website containing two OAuth, Facebook and Gmail
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%203/Documentation/Images/11.WelcomePage.png) 
 Fig 2. Wireframe showing the Home Page for website where two Mash Up’s are used.
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%203/Documentation/Images/12.FaceDetection_WF.png)  
 Fig 3. Wireframe for Face Detection Page for the User Interface.
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%203/Documentation/Images/13.Barcode_WF.png)  
- Fig 4. Wireframe for Bar Code Set Up for the UI.
+Fig 4. Wireframe for Bar Code Set Up for the UI.
 # TASK 2: Create OAuth Login and Registration
 **Login Page:**   
 OAuth Login are created using the Google Mail and Facebook API’s. The authorization details the account namely username and password to Login into the website. The website displays the Client Mash Up’s.
@@ -39,6 +39,7 @@ Fig 8. Home Page for the Website displaying Client Mash Up’s.
 **Face Detection Page:**   
 Face Detection functionality has been developed by using Face ++ API.
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%203/Documentation/Images/5.faceDetection.bmp)  Fig 9. Face Detection Page of the Web Application.   
+  
 This takes the URL of the Image as input and detects the number of persons in the Image using Facial recognition. In addition to the above feature, this functionality also gives the information about all the people whose are present in the image like Gender, Age, Race and their Smiling Value depicted from the Image.
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%203/Documentation/Images/6.FD1.bmp)   
 Fig 10. Face Detection results for Image 1.
