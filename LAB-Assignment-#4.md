@@ -1,6 +1,6 @@
 **Welcome to Lab Assignment #4 Wiki Page!**   
 Submission on 2/15/17   
-**Abstract:**   
+# **Abstract:**   
 The main objective of this assignment is to provide an overview on creating an native android application using android studio. The application uses the help of "WORDS API" to find the meaning and parts of speech of the requested word.    
 #TASK: Create WireFrames for Android Application.
 To present the rough view of the Android Application, Wireframes are created using online web service called creately.com.
@@ -41,5 +41,5 @@ A word search is performed and the results are displayed below.Definition and pa
  
 Fig 9. Word Search is performed in Home page of the Application.  
   
-**References:**
+**References:**   
 [WORDS API](https://market.mashape.com/wordsapi/wordsapi#definitions)
