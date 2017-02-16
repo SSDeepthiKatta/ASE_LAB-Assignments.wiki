@@ -1,6 +1,6 @@
-**Welcome to Lab Assignment #4 Wiki Page!**
-Submission on 2/15/17
-**Abstract:**  
+**Welcome to Lab Assignment #4 Wiki Page!**   
+Submission on 2/15/17   
+**Abstract:**   
 The main objective of this assignment is to provide an overview on creating an native android application using android studio. The application uses the help of "WORDS API" to find the meaning and parts of speech of the requested word.    
 #TASK: Create WireFrames for Android Application.
 To present the rough view of the Android Application, Wireframes are created using online web service called creately.com.
