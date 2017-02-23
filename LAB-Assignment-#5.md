@@ -12,8 +12,7 @@ Fig 2. Wireframe for Registration Page of Android App.
 # TASK 1: Create an Android application for users’ signup   
 An Android application is created using GOOGLE MAPS API, which displays the current location of the address and displays the image uploaded or captured at that point of time.   
 On launching the Application, the first screen is the login page which is displayed below.   
-    
-Fig 4. Login Page for the Application.    
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%205/Documentation/Screenshots/4.LoginPage.png)   Fig 4. Login Page for the Application.    
     
 Initially, any new user must register into the application by adding their email address, full name of the user and setting up a password.    
     
