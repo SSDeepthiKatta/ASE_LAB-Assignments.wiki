@@ -3,13 +3,11 @@ Submission on 2/22/2017
 # TASK: Create WireFrames for Android Application.   
 To present the rough view of the Android Application, Wireframes are created using online web service called creately.com.
 Below provided are the screenshots for Wireframes of the My Location Android Application.   
-   
+ ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%205/Documentation/Screenshots/1.LoginPage_WF.png)   
 Fig 1. Wireframe for Login Page of Android App.   
-   
- 
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%205/Documentation/Screenshots/2.RegisterPage_WF.png)   
 Fig 2. Wireframe for Registration Page of Android App.    
-    
-Fig 3. Wireframe for Word Search Android App.    
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%205/Documentation/Screenshots/3.HomePage_WF.png)    Fig 3. Wireframe for Word Search Android App.    
 # TASK 1: Create an Android application for users’ signup   
 An Android application is created using GOOGLE MAPS API, which displays the current location of the address and displays the image uploaded or captured at that point of time.   
 On launching the Application, the first screen is the login page which is displayed below.   
