@@ -34,8 +34,8 @@ A basic application of Flipping a Coin is designed and deployed to the Smart Wat
 The application is created with Flip Coin Application name. The screenshot provided below shows the app displayed among various apps present in the Emulator.    
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%206/Documentation/Screenshots_AndroidWear/AppLogo.png)    
 Fig 1. Flip Coin Application in Android Smart Watch Emulator.    
-After opening the Application a coin is displayed with a ‘Flip Coin’ button on the side.
-    
+After opening the Application a coin is displayed with a ‘Flip Coin’ button on the side.    
+   
 On clicking the button, the coin is rotated and the result shown is either Heads or Tails. A message is shown either Heads or Tails.     
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%206/Documentation/Screenshots_AndroidWear/Heads.png)    
 Fig 2. After flipping, the result shown is Heads!
