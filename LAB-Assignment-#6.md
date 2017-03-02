@@ -5,6 +5,7 @@ Submission on 3/2/17
 #TASK 1:  Create Cardboard App with an Additional Feature such as Game.  
 
 An Android Game Application which is compatible for the Google Cardboard. This is implemented by using the samples available from the gvk-android-kit. The  game basically is the 360 View deployed in Google Cardboard which is similar to Treasure hunt model in the samples.   
+    
 In this game, the augmented reality is considered like the famous Pokemon Go. The game show cases collecting the cardboard boxes which pops up at random positions which are located in any angle of 360.
 Opening the App in the Android phone,    
     
