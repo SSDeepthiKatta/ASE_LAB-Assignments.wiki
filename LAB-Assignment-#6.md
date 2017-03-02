@@ -1,6 +1,6 @@
 **Welcome to Lab Assignment #6 Wiki Page!**   
 
-Submission on 3/2/17   
+Submission on 3/1/17   
 
 #TASK 1:  Create Cardboard App with an Additional Feature such as Game.  
 
