@@ -51,6 +51,11 @@ Fig 14. Locating the current location in the map.
 Fig 15. Satellite View of the Current location in Google Maps.   
 #TASK 3: Create a Mobile Application related to your project   
 Mobile Application is created for the Ionic Framework Application. The screenshots are given below for the mobile application which is run on a android emulator.   
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%207/Documentation/Screenshots/Android_HomePage.PNG)   
+   
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%207/Documentation/Screenshots/Android_RestoDetails.PNG)   
+   
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%207/Documentation/Screenshots/Android_GoogleMaps.PNG)   
 #TASK 4: Write at least 3 Unit Test Cases related to your application.
 The unit Test Cases are implemented manually and the results are shown in the tabular format provided below.    
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%207/Documentation/Screenshots/Test%20cases.bmp)     
