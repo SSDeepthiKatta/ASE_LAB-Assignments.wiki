@@ -1,5 +1,7 @@
 **Welcome to Lab Assignment #7 Wiki Page!**  
+   
 Submission on 3/8/17   
+   
 **Abstract:**   
 The main objective of this assignment is to provide an overview on creating an Ionic FrameWork Application. This application is created using Brackets software which involves the home page having mashup with two web services. Also a mobile application is created with good UI and the wireframes are created using creately.com. Test cases are created for the application.   
 #TASK: Create WireFrames for Ionic FrameWork Application.   
@@ -55,8 +57,8 @@ Using YSlow Add-on in chrome, the web application got a Grade C.
 Fig 15. Testing the Application using YSlow Tool.
    
 **References:**   
-https://developers.google.com/maps/documentation/business/   
-http://ionicframework.com/docs/   
-https://developers.google.com/places/   
-https://developers.google.com/maps/
+[Google Maps Documentation](https://developers.google.com/maps/documentation/business/)   
+[Ionic Frame Work Documentation](http://ionicframework.com/docs/ )  
+[Google Places API](https://developers.google.com/places/ )  
+[Google Maps API](https://developers.google.com/maps/)
 
