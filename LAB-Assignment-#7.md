@@ -7,19 +7,21 @@ The main objective of this assignment is to provide an overview on creating an I
 #TASK: Create WireFrames for Ionic FrameWork Application.   
 To present the rough view of the Ionic Framework Application, Wireframes are created using online web service called creately.com. The web Application layouts are presented.   
 Below provided are the screenshots for Wireframes of the Ionic Framework Application.
-   
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%207/Documentation/Screenshots/Login%20Page_WF.png)     
 Fig 1. Wireframe for Login Page of the Application.
-   
-Fig 2. Wireframe for Registration Page of the Application.
- 
-Fig 3. Wireframe for Restaurants Details of the Ionic Framework Application.
- 
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%207/Documentation/Screenshots/Registration%20Page_WF.png)   
+Fig 2. Wireframe for Registration Page of the Application.   
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%207/Documentation/Screenshots/Resto_WF.png)   
+Fig 3. Wireframe for Restaurants Details of the Ionic Framework Application.   
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%207/Documentation/Screenshots/Home%20Page_WF.png)   
 Fig 4. Wireframe for Single Restaurant details showing picture and directions options.    
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%207/Documentation/Screenshots/Maps_WF.png)   
+Fig 5. Wireframe for current location display in Google Maps
 #TASK 1: Create an Ionic FrameWork Application.   
 An Ionic Framework Application is created using Brackets Software. A basic login page consisting of Login and Register buttons. On clicking Login, the application is navigated to home page. On clicking Register, the application opens a register page which takes the details of a new user.    
-On launching the Application, the first screen is the login page
- 
-Fig 5. Login Page displayed after opening the application.    
+On launching the Application, the first screen is the login page   
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%207/Documentation/Screenshots/1.login.bmp)    
+Fig 6. Login Page displayed after opening the application.    
 Initially, any new user must register into the application by adding their email address and setting up a password.
  
 Fig 6. Registration Page of the Web Application.   
