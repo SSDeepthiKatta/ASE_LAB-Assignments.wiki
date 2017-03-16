@@ -44,27 +44,57 @@ Fig 10. Locating the current location in the map.
 #TASK 2: Use Yslow to Analyse the Performance of all HTML Pages.   
 The performance analysis of all HTML pages are done using YSlow Testing Tool. The screenshots are provided below with the grades given to all the HTML pages.   
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/a.Yslow_test_login.bmp)   
-Fig 11. YSlow analysis for Login Page.
+Fig 11. YSlow analysis for Login Page.   
+   
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/b.Yslow_test_register.bmp)    
-Fig 12. YSlow Analysis for Registration Page.
+Fig 12. YSlow Analysis for Registration Page.   
+    
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/c.Yslow_test_Co-ord.bmp)    
-Fig 13. YSlow Analysis for Geo Location Page.
+Fig 13. YSlow Analysis for Geo Location Page.    
+    
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/d.Yslow_test_Resto.bmp)    
-Fig 14. Yslow Performance Analysis for List of Restaurants Page.
+Fig 14. Yslow Performance Analysis for List of Restaurants Page.    
+    
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/e.Yslow_test_Resto_detail.bmp)    
 Fig 15. YSlow Analysis for Restaurant Details Page.
     
-In addition to Yslow, performance analysis is done on the web application through Selenium IDE Tool by running the application in Mozilla Firefox browser.    
-The screenshot is provided below for the obtained test results.    
+In addition to Yslow, performance analysis is done on the web application through Selenium IDE Tool by running the application in Mozilla Firefox browser.     
+   
+The screenshot is provided below for the obtained test results.      
+   
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/Test_seleniumIDE.bmp)    
 Fig 16. Selenium IDE Testing results for the Ionic Application.   
 
 #TASK 3: Deploy application to Android Device.   
 Mobile Application is created for the Ionic Framework Application. The screenshots are given below for the mobile application which is run on an android emulator.      
-
+   
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/Mobile/1.login.bmp)   
+   
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/Mobile/2.register.bmp)   
+   
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/Mobile/3.register_admin.bmp)   
+   
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/Mobile/4.login_admin.bmp)   
+   
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/Mobile/5.Login_fail.bmp)   
+   
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/Mobile/6.geoLoc.bmp)    
+    
+https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/Mobile/7.geoLoc_Coord.bmp   
+   
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/Mobile/7.Resto_list.bmp)   
+   
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/Mobile/8.Resto_details.bmp)   
+   
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/Mobile/8.Resto_pics.bmp)   
+   
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/Mobile/9.Resto_map.bmp)    
+   
+![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/Mobile/10.resto_map_satellite.bmp)   
+   
 **References:**
-https://developers.google.com/maps/documentation/business/
-http://ionicframework.com/docs/
-https://developers.google.com/places/
-https://developers.google.com/maps/
+[Google Maps Documentation](https://developers.google.com/maps/documentation/business/)   
+[Ionic Frame Work Docs](http://ionicframework.com/docs/)   
+[Google Places](https://developers.google.com/places/)    
+[Google Maps](https://developers.google.com/maps/)
 
