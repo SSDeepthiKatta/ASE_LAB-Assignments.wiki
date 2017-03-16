@@ -4,7 +4,7 @@ Submission on 3/15/2017
 **Abstract:**   
 The main objective of this assignment is to provide a plugin to Ionic FrameWork Application created in Lab Assignment 7. The application is located to extract nearby restaurants from a particular location. Now using Google Co-ordinates are implemented by adding the Co-ordinates Cordova Plugin in the Ionic Frame Work Application. Then the application is deployed to the android device. Yslow is used to test the performance of all the web pages created.  
 
-# TASK1: Use at least one Cordova Plugin related to your project   
+# TASK1: Use at least one Cordova Plugin related to the project   
 An Ionic Framework Application is created using Brackets Software. A basic login page consisting of Login and Register buttons. On clicking Login, the application is navigated to home page. On clicking Register, the application opens a register page which takes the details of a new user.       
     
 A user account is created for ‘Admin’. The username and password are set inbuilt in the application as “Admin”. On clicking Create Account, a new account is created.    
