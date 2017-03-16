@@ -93,8 +93,8 @@ https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Docume
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/Mobile/10.resto_map_satellite.bmp)   
    
 **References:**    
-[Google Maps Documentation](https://developers.google.com/maps/documentation/business/)
-[Google Location Co-ordinates Docs](https://developers.google.com/maps/documentation/geocoding/intro)   
+[Google Maps Documentation](https://developers.google.com/maps/documentation/business/)   
+[Google Location Co-ordinates Docs](https://developers.google.com/maps/documentation/geocoding/intro)    
 [Ionic Frame Work Docs](http://ionicframework.com/docs/)   
 [Google Places](https://developers.google.com/places/)    
 [Google Maps](https://developers.google.com/maps/)
