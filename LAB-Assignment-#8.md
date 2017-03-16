@@ -1,10 +1,10 @@
 **Welcome to LAB Assignment #8 WIKI Page**   
 Submission on 3/15/2017    
      
-**Abstract:**
+**Abstract:**   
 The main objective of this assignment is to provide a plugin to Ionic FrameWork Application created in Lab Assignment 7. The application is located to extract nearby restaurants from a particular location. Now using Google Co-ordinates are implemented by adding the Co-ordinates Cordova Plugin in the Ionic Frame Work Application. Then the application is deployed to the android device. Yslow is used to test the performance of all the web pages created.  
 
-#TASK1: Use at least one Cordova Plugin related to your project   
+# TASK1: Use at least one Cordova Plugin related to your project   
 An Ionic Framework Application is created using Brackets Software. A basic login page consisting of Login and Register buttons. On clicking Login, the application is navigated to home page. On clicking Register, the application opens a register page which takes the details of a new user.       
     
 A user account is created for ‘Admin’. The username and password are set inbuilt in the application as “Admin”. On clicking Create Account, a new account is created.    
@@ -41,7 +41,7 @@ Fig 9. Displaying photos of food from the restaurant.
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/10.Location_maps.bmp)    
 Fig 10. Locating the current location in the map.
    
-#TASK 2: Use Yslow to Analyse the Performance of all HTML Pages.   
+# TASK 2: Use Yslow to Analyse the Performance of all HTML Pages.   
 The performance analysis of all HTML pages are done using YSlow Testing Tool. The screenshots are provided below with the grades given to all the HTML pages.   
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/a.Yslow_test_login.bmp)   
 Fig 11. YSlow analysis for Login Page.   
@@ -65,7 +65,7 @@ The screenshot is provided below for the obtained test results.
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/Test_seleniumIDE.bmp)    
 Fig 16. Selenium IDE Testing results for the Ionic Application.   
 
-#TASK 3: Deploy application to Android Device.   
+# TASK 3: Deploy application to Android Device.   
 Mobile Application is created for the Ionic Framework Application. The screenshots are given below for the mobile application which is run on an android emulator.      
    
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%208/Documentation/Screenshots/Mobile/1.login.bmp)   
