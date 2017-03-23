@@ -3,8 +3,7 @@
 Submission on 3/22/2017   
 
 **Abstract:**   
-The main aim of this application is to create a Private REST service that is Mashup of at least two public REST services.  
-This private web service is used in Web Application.   
+The main aim of this application is to create a Private REST service that is Mashup of at least two public REST services.The private web service are used in a Web Application.   
 
 # TASK 1: Create a Private REST service that is Mashup of at least two public REST services.   
 The Web Application created is the Mashup of two public REST services   
