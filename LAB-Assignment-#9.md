@@ -53,11 +53,9 @@ Fig 10. YSlow Grade Results for Home Page.
 ![](https://github.com/SSDeepthiKatta/ASE_LAB-Assignments/blob/master/LAB%209/Documentation/Screenshots/YSlow2a.bmp)   
 Fig 11. YSlow Statistics for Home Page.   
    
-**References:**
-1.	http://stackoverflow.com/   
-2.	http://www.restapitutorial.com/   
-3.	https://www.tutorialspoint.com/restful/   
-4.	https://developer.foursquare.com/   
-5.	https://openweathermap.org/api
-
+**References:**  
+[http://www.restapitutorial.com/](REST API Tutorial)   
+[https://www.tutorialspoint.com/restful/](REST Web Services Tutorial)   
+[https://developer.foursquare.com/](Four Square API)   
+[https://openweathermap.org/api](Open Weather API)
 
